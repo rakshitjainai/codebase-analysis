@@ -1,0 +1,67 @@
+{
+  "title": "Design and Deliver Verifiable Certificates | Certopus",
+  "description": "Certopus is the most trusted digital credentials platform to design, generate, store and send verifiable certificates & digital badges right from your fingertips.",
+  "keywords": "certopus, digital credentials, what are digital credentials, badge platform, digital certificates, digital badging, digital credential management software, digital credentialing, top digital credential platform, digital credentials platform, verifiable digital credentials, linkedin credentials, linkedin certificates, student badges, issue digital credentials, credly alternatives, accredible alternatives, sertifier alternatives, certifier alternatives, certifyme alternatives",
+  "bookDemo": "Book a Demo",
+  "heroTitle": "A Powerful and Reliable Solution for",
+  "heroSub": "Do you want to create digital credentials like certificates & badges that are secure, easy to access, maintain and share? Certopus is what you need.",
+  "orgUsers": "organizations have streamlined their certificate issuance with Certopus",
+  "contactUs": "Contact us",
+  "noCreditCard": "No credit card required.",
+  "email": "Email",
+  "claimFree": "Claim Free",
+  "cards": {
+    "one": "Reward achievements, encourage skills and showcase skills with digital badges that meet the Open Badge Standards.",
+    "two": "Issue secure and beautiful digital certificates that cannot be altered or forged with our bank level security.",
+    "three": "Enhance your recipients' skills with micro-credentials. Simplify the process of issuing and managing your credentials."
+  },
+  "getStarted": {
+    "title": "Get started with ",
+    "sub": "Learn how to design, bulk generate, automate certificate and badge issuance, and gain insights.",
+    "t1": "Create a Free Account",
+    "s1": "Sign up for free to gain access to Certopus as well as 50 free certificate credits to try out the services.",
+    "t2": "Design your Credentials",
+    "s2": "Design credentials using our template engine, which includes a rich library of professionally designed certificates or badges.",
+    "t3": "Issue Credentials",
+    "s3": "You can bulk generate high quality pdf and deliver the personalised certificates to the recipients in a few clicks!",
+    "t4": "Get Insights",
+    "s4": "Get insights on the performance of your campaign, and plan accordingly to garner the best audience response!"
+  },
+  "proofOne": "Reputed organizations rely on Certopus for digital credentials.",
+  "proofTwo": "Countries where Certopus credentials are issued, accessed, verified, and shared",
+  "feature": {
+    "live": "See it Live",
+    "t1": "User-friendly Designer & Templates",
+    "s1": "Design beautiful certificates and badges within Certopus with help of our library of professionally designed templates, as well as you can use your own designs.",
+    "t2": "Bulk Generation & Automation",
+    "s2": "Design beautiful certificates and badges with Certopus using our library of professionally crafted templates, or customize your own.",
+    "t3": "White-labelled Branded Experience",
+    "s3": "Do you want to boost your brand reputation and attract more learners? Showcase your credentials on your own website with your own branding. Build trust and recognition with your learners with our white-labelling module.",
+    "t4": "Data-rich insights",
+    "s4": "Discover the power of your digital credentials with Certopus analytics dashboard. With Certopus, you can monitor the reach and impact of your certificates and badges across various platforms. You can also measure the RoI of your credentialing programs, optimize your marketing strategies, and enhance your brand reputation."
+  },
+  "social": {
+    "sub": "Social Sharing",
+    "title": "Grow with Network",
+    "description": "When your learners showcase their digital credentials you issue using Certopus, they become your brand ambassadors. It creates viral network effect when they showcase their achievement, helping you reach more potential leads. This is a lead magnet that boosts conversions by 50%. Don’t miss this opportunity."
+  },
+  "polygon": {
+    "title": "Issuing Web3 Credentials Made Easy",
+    "sub": "Certopus has collaborated with Polygon ID to help you stay compliant with latest industry standards:"
+  },
+  "getStartedBtn": "Get Started",
+  "integrations": {
+    "t1": "REST API & Webhooks",
+    "s1": "Automate the entire credentials issuance and management process with API & webhooks.",
+    "t2": "Leading LMS Platforms",
+    "s2": "Issue certificates and badges as soon as learners complete a self-paced course.",
+    "t3": "Spreadsheets",
+    "s3": "Conveniently bulk issue certificates and badges by uploading data in spreadsheet format.",
+    "t4": "Forms",
+    "s4": "Issue certificates and badges as soon as you receive a form entry.",
+    "t5": "Webinar Platforms",
+    "s5": "Issue certificates and badges automatically to webinar or meeting attendees.",
+    "t6": "Integration Platforms",
+    "s6": "Integrate Certopus with thousands of third party applications using integration platforms."
+  }
+}

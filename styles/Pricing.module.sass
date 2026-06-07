@@ -1,0 +1,201 @@
+=w
+    @media only screen and (max-width: "1419px")
+        @content
+=x
+    @media only screen and (max-width: "1339px")
+        @content
+=d
+    @media only screen and (max-width: "1179px")
+        @content
+=t
+    @media only screen and (max-width: "1023px")
+        @content
+=m
+    @media only screen and (max-width: "767px")
+        @content
+=a
+    @media only screen and (max-width: "639px")
+        @content
+=s
+    @media only screen and (max-width: "474px")
+        @content
+=nl
+    &:not(:last-child)
+        @content
+=nf
+    &:not(:first-child)
+        @content
+
+.landingH3
+    font-size: 34px !important
+    font-weight: 700 !important
+    color: var(--primary) !important
+    max-width: 80%
+    margin: 0 auto
+    text-align: center
+    +m
+        font-size: 28px !important
+    span
+        color: var(--secondary) !important
+
+.bookMeetinButton
+    display: inline
+    align-items: center
+    justify-content: center
+    padding: 12px 24px
+    border-radius: 6px
+    background-color: var(--secondary)
+    color: white
+    font-size: 16px
+    font-weight: 700
+    transition: all 0.3s ease-in-out !important
+    &:hover
+        color: white
+        box-shadow: 0px 4px 14px 4px #ffdccd
+
+.hideM
+    +m
+        display: none !important
+
+.hideT
+    +t
+        display: none !important
+
+.showT
+    display: none !important
+    +t
+        display: flex !important
+
+.sticky
+    position: fixed !important
+    top: 60px
+    z-index: 999
+    padding-top: 0
+    margin: 0 !important
+    width: 100%
+    max-width: 100% !important
+    padding-bottom: 0
+    background: rgba(255, 255, 255, 0.5607843137)
+    -webkit-backdrop-filter: blur(16px)
+    backdrop-filter: blur(16px)
+    box-shadow: 0 13px 35px -12px rgba(35, 35, 35, 0.1)
+.stickyHeader
+    // height: 220px !important
+    +t
+        display: flex !important
+        flex-direction: row
+        top: 60px
+        padding: 16px 16px !important
+        // height: 60px !important
+
+.landingCards
+    display: flex
+    flex-direction: row
+    padding: 0 8px
+    margin: 0 auto
+    max-width: 1400px
+    margin-top: 40px
+    +d
+        max-width: 100%
+    +t
+        flex-direction: column
+        margin-top: 20px
+        padding: 0
+
+.priceCard
+    width: 400px
+    padding: 0 16px
+
+.priceCardHeight
+    height: 550px
+    +m
+        height: auto
+
+.supportText
+    font-size: 18px
+    color: white
+    margin: 0
+    max-width: 50%
+    font-weight: 300
+    +m
+        max-width: 100%
+        text-align: justify
+        margin: 16px 32px 16px 0
+
+.testimonials
+    display: flex
+    flex-direction: row
+    padding: 0 8px
+    margin: 0 auto
+    max-width: 1400px
+    margin-top: 40px
+    +d
+        max-width: 100%
+    +t
+        margin-top: 20px
+        padding: 0
+        flex-direction: column
+        width: 100%
+    .width
+        width: 550px
+        +t
+            width: auto
+
+.newPricing
+    border-radius: 36px
+    border: 2px solid rgba(252, 157, 0, 0.75)
+    background: rgba(252, 157, 0, 0.10)
+    padding: 2px 16px
+    display: inline-block
+    margin-top: 2px
+    margin-bottom: 32px
+    color: #9A6000
+    font-size: 16px
+    position: relative
+    text-align: center
+    transition: all 0.3s
+    white-space: break-spaces
+    +m
+        margin: 16px 8px
+        line-height: 22px
+        font-size: 12px
+
+.newPricing:hover
+    background: rgba(252, 157, 0, 0.15)
+    border: 2px solid rgba(252, 157, 0, 0.85)
+    color: #9A6000
+
+.mobileColumn
+    +m
+        flex-direction: column
+
+.newPricing:before
+    content: ""
+    z-index: -1
+    position: absolute
+    top: 0
+    right: 0
+    bottom: 0
+    left: 0
+    background: rgba(252, 157, 0, 0.20)
+    transform: translate3d(0px, 16px, 0) scale(0.95)
+    filter: blur(8px)
+    opacity: var(0.7)
+    transition: all 0.3s
+    border-radius: inherit
+   
+
+.newPricing::after
+    content: url("data:image/svg+xml,%3Csvg width='16px' height='12px' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.9482 5.5L19.1714 10.7951C19.6172 11.1744 19.6433 11.8539 19.2279 12.2664L12.9482 18.5' stroke='%239A6000' stroke-width='3' stroke-miterlimit='10'%3E%3C/path%3E%3Cpath d='M19.1107 11.5L4 11.5' stroke='%239A6000' stroke-width='3' stroke-miterlimit='10'%3E%3C/path%3E%3C/svg%3E")
+    margin-left: 8px
+    transition: all 0.3s
+    max-width: 16px
+    max-height: 16px
+    
+
+.newPricing:hover::after
+    margin-left: 16px
+
+.newPricing:hover:before
+    opacity: var(0.8)
+    transform: translate3d(0px, 20px, 0) scale(0.97)

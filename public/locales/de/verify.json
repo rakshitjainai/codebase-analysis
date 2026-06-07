@@ -1,0 +1,30 @@
+{
+  "title": "Portal zur Verifizierung",
+  "fileVerification": "Dateibasierte Überprüfung",
+  "idVerification": "Verwenden der Zertifikat-ID oder E-Mail-Adresse",
+  "recommended": "(Empfohlen🔒)",
+  "uploadPdf": "PDF-Datei des Zertifikats hochladen",
+  "enterId": "Geben Sie Ihre Anmeldedaten-ID oder E-Mail-Adresse ein",
+  "idHelp1": "Wo finde ich die Zertifikats-ID? ↗",
+  "idHelp2": "Wie ist die dateibasierte Verifizierung sicherer? ↗",
+  "tampered": {
+    "title": "Das hochgeladene Zertifikat scheint manipuliert zu sein! ⚠️",
+    "filestatus": "Vorsicht! Keine Originaldatei",
+    "filemessage": "Es kann gefälscht sein oder sogar eine Dateioperation wie Komprimierung durchlaufen haben, was bedeutet, dass die Datei keine Originaldatei ist. Normalerweise werden Dateien, die in sozialen Medien geteilt werden, automatisch komprimiert, also keine Panik, prüfen Sie, ob der Inhalt authentisch ist",
+    "contentstatus": "Inhalt wird geändert",
+    "contentmessage": "Die Textdetails auf dem Berechtigungsnachweis wurden geändert, was bedeutet, dass der hochgeladene Berechtigungsnachweis gefälscht ist.",
+    "contenttruestatus": "Inhalt ist authentisch ✅",
+    "contenttruemessage": "Die Textangaben auf dem Zertifikat sind authentisch. Der Inhalt der Datei ist authentisch, aber die Datei kann verändert worden sein. Bitte überprüfen Sie die unten angegebenen Details der Bescheinigung"
+  },
+  "authentic": {
+    "title": "Das hochgeladene Zertifikat ist authentisch ✅",
+    "nftclaim": "Nicht beansprucht",
+    "credentialid": "Zertifikat-ID:",
+    "credentialurl": "Zertifikat-URL:",
+    "credentialholder": "Inhaber des Zertifikats:",
+    "credentialissuer": "Aussteller des Zertifikats:",
+    "issuedate": "Ausgabedatum:",
+    "expireson": "Läuft aus am:",
+    "expired": "Das hochgeladene Zertifikat ist abgelaufen⌛"
+  }
+}

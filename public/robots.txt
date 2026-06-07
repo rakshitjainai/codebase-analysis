@@ -1,0 +1,8 @@
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: *
+Disallow: 
+Allow: /
+Host: https://certopus.com
+Sitemap: https://certopus.com/sitemap.xml

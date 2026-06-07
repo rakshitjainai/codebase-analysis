@@ -1,0 +1,30 @@
+{
+    "title": "Portal de verificare",
+    "fileVerification": "Verificare bazată pe fișiere",
+    "idVerification":"Folosind ID-ul de acreditare sau adresa de e-mail",
+    "recommended": "(Recomandat🔒)",
+    "uploadPdf": "Încărcați fișierul PDF al certificatului",
+    "enterId": "Introduceți ID-ul de autentificare sau adresa de e-mail",
+    "idHelp1":"Unde se găsește ID-ul acreditării? ",
+    "idHelp2":"Cum este mai sigură verificarea bazată pe fișiere? ",
+    "tampered": {
+      "title": "Certificatul încărcat pare a fi modificat! ⚠️",
+      "filestatus": "Prudență! Nu este un filier originale",
+      "filemessage": "Poate fi falsificat sau chiar a trecut printr-o operațiune de fișier, cum ar fi compresia, ceea ce înseamnă că fișierul nu este unul original. De obicei, fișierul partajat pe rețelele sociale este comprimat automat, așa că nu vă panicați, verificați dacă conținutul este autentic",
+      "contentstatus": "Conținutul este modificat",
+      "contentmessage": "Detaliile textului despre acreditări au fost modificate, ceea ce înseamnă că acreditările încărcate sunt falsificate.",
+      "contenttruestatus": "Conținutul este autentic ✅",
+      "contenttruemessage": "Detaliile textului de pe acreditări sunt autentice. Conținutul din fișier este autentic, dar este posibil ca fișierul să se fi modificat;"
+    },
+    "authentic": {
+      "title": "Certificatul încărcat este autentic ✅",
+      "nftclaim": "Nerevendicat",
+      "credentialid": "ID certificat:",
+      "credentialurl": "URL-ul certificatului:",
+      "credentialholder": "Titularul certificatului:",
+      "credentialissuer": "Emitentul certificatului:",
+      "issuedate": "Data emiterii:",
+      "expireson": "Expira la:",
+      "expired": "Certificatul încărcat a fost expirat⌛"
+    }
+  }

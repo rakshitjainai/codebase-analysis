@@ -1,0 +1,567 @@
+=w
+	@media only screen and (max-width: "1419px")
+		@content
+=x
+	@media only screen and (max-width: "1339px")
+		@content
+=d
+	@media only screen and (max-width: "1179px")
+		@content
+=t
+	@media only screen and (max-width: "1023px")
+		@content
+=m
+	@media only screen and (max-width: "767px")
+		@content
+=a
+	@media only screen and (max-width: "639px")
+		@content
+=s
+	@media only screen and (max-width: "474px")
+		@content
+=nl
+	&:not(:last-child)
+		@content
+=nf
+	&:not(:first-child)
+		@content
+
+$black: #272E35
+$white: #ffffff
+$gray: #6E757C
+$gray-dark: #6A7986
+$gray-light: #BAC3CA
+$orange: #FAA87A
+$asphalt: #969DB1
+$light: #EEEFF2
+$primary: #FF6E30
+$secondary: #748FB5
+$dark: #1E252B
+$dark-bg: #2C353D
+$dark-light: #74777E
+
+.glassCard
+	background: rgba(255, 255, 255, 0.1)
+	box-shadow: inset 0px -2.50406px 2.50406px rgba(255, 255, 255, 0.9), inset 0px -2.50406px 10.0163px rgba(255, 255, 255, 0.5), inset 0px 2.50406px 10.0163px rgba(255, 255, 255, 0.3)
+	backdrop-filter: blur(10.0163px)
+	border-radius: 32px
+	margin: 1.5rem
+	padding: 32px
+
+.row
+	display: flex
+	flex-wrap: no-wrap
+	flex-direction: row
+	+m
+		flex-direction: column
+
+.horDivider
+	width: 12px
+	+m
+		display: none
+
+.vertDivider
+	height: 12px
+	+m
+		display: none
+
+.bg
+	background: #F2F8FF
+	background-size: cover
+
+.mobilerow
+	padding: 100px
+	justify-content: space-between
+	+m
+		flex-direction: column-reverse
+		justify-content: space-between
+		padding: 60px
+
+.certimg
+	padding: 15px
+	object-fit: contain
+	border-radius: 20px
+	cursor: pointer
+	+m
+		width: 200px
+		height: 110px
+		margin: auto
+		padding: 12px
+
+.bg2
+	width: 200px
+	height: 200px
+	border-radius: 10px
+	text-align: center
+	display: flex
+	justify-content: center
+	+m
+		width: 150px
+		height: 110px
+		margin: 15px auto
+
+.all
+	padding: 50px
+	padding-top: 30px
+	justify-content: space-between
+	position: relative
+	+m
+		justify-content: space-between
+		padding: 10px
+
+.details
+	padding: 10px
+	flex-direction: column
+	display: flex
+
+.detailsShowcase
+	display: flex
+	flex-direction: row
+	+t
+		flex-direction: column
+
+.issuerButton
+	width: 230px
+	height: 44px
+	border-radius: 6px
+	// margin-top: 20px
+	display: flex
+	align-items: center
+	justify-content: center
+	position: relative
+
+.issueText
+	font-family: 'Source Sans Pro'
+	font-style: normal
+	font-weight: 600
+	font-size: 16px
+	line-height: 20px
+	text-align: center
+	+m
+		font-size: 10px
+		line-height: 10px
+
+.demoButton
+	width: 210px
+	font-size: 17px
+	border: 2px solid #000
+	text-align: center
+	border-radius: 8px
+	font-weight: 500
+	color: #000
+	position: relative
+	transition: all 0.3s ease-in-out
+	+m
+		width: 100px
+
+.socials
+
+	flex-direction: row
+	flex-wrap: nowrap
+	display: flex
+	+t
+		flex-direction: row
+		align-items: center
+
+.pdfLinkedin
+	flex-direction: row
+	flex-wrap: nowrap
+	display: none
+	+m
+		display: flex
+		justify-content: space-between
+		flex-direction: row
+
+.shareText
+	margin-left: 20px
+	margin-top: 50px
+	+t
+		margin-top: 20px
+.demoButton:hover
+	background: #eef3f9
+	border-color: #eef3f9
+
+.leading
+	width: 40px
+	height: 40px
+	border-radius: 6px
+	position: relative
+	margin: 0
+	margin-right: 16px
+	object-fit: cover
+
+.leading2
+	width: 60px
+	height: 60px
+	margin: 20px
+	border-radius: 6px
+	background: linear-gradient(94.8deg, #FF6E30 0.79%, #FF6E30 99.48%)
+
+.textOverflow
+	overflow: hidden
+	text-overflow: ellipsis
+	white-space: nowrap
+
+.issueFont
+	font-family: 'Source Sans Pro'
+	font-style: normal
+	font-weight: 500
+	font-size: 14px
+	line-height: 10px
+	color: #2C353D
+	+m
+		font-size: 14px
+		line-height: 10px
+		margin-top: 10px
+
+.issueFont2
+	font-family: 'Source Sans Pro'
+	font-style: normal
+	font-weight: 600
+	font-size: 20px
+
+	color: #2C353D
+	+m
+		font-size: 20px
+		line-height: 25px
+
+.desctext
+	font-style: normal
+	font-weight: normal
+	font-size: 16px
+	color: #2C353D
+	line-height: 24px
+	+m
+		font-size: 15px
+		line-height: 20px
+
+.background
+	width: 100%
+	height: 28px
+	overflow-x: scroll
+	margin-left: 10px
+	background: rgba(0, 0, 0, 0.05)
+	border-radius: 6px
+	&::-webkit-scrollbar
+		display: none
+
+.center
+	margin: 0
+	position: absolute
+	top: 50%
+	left: 50%
+	-ms-transform: translate(-50%, -50%)
+	transform: translate(-50%, -50%)
+
+.showCase
+	--border-size: 1px
+	--border-angle: 0turn
+	width: 360px
+	height: 200px
+	flex-direction: column
+	display: flex
+	position: relative
+	padding: 16px
+	justify-content: space-around
+	border: 0.67px solid rgba(30, 24, 54, 0.16)
+	border-radius: 8px
+	background-position: center center
+	background-repeat: no-repeat
+
+	backdrop-filter: blur(10px)
+	background-color: rgba(255, 255, 255, 0.2)
+
+	+t
+		width: auto
+		min-height: 180px
+		height: auto
+	+m
+		border: 0
+		min-height: 40px
+		justify-content: space-evenly
+		padding: 8px 16px
+
+.showCase1
+	display: flex
+	justify-content: space-between
+
+.socialBtn
+	width: 52px
+	height: 52px
+	border-radius: 6px
+	// margin-top: 20px
+	// margin-left: 16px
+	transition: 0.5s
+	position: relative
+	&:hover
+		transform: scale(1.05)
+	+m
+		width: 48px
+		height: 48px
+.nftBtn
+	width: 230px
+	height: 44px
+	border-radius: 6px
+	// margin-top: 20px
+	display: flex
+	align-items: center
+	justify-content: center
+	position: relative
+	transition: 0.2s
+	+m
+		width: 120px
+		height: 40px
+	&__nft
+		background: linear-gradient(94.8deg, #EF78B1 0.79%, #3500A7 99.48%)
+		&:hover
+			background: linear-gradient(-94.8deg, #EF78B1 0.79%, #3500A7 99.48%)
+			transform: scale(1.05)
+
+.ctaBtn
+	min-width: 96px
+	height: 36px
+	padding: 0 6px
+	border-radius: 6px
+	transition: 0.5s
+	display: flex
+	align-items: center
+	justify-content: center
+	position: relative
+	border: 1px
+	cursor: pointer
+	border: 1px solid var(--color)
+	color: var(--color)
+	margin-right: 6px
+	background-color: #fff
+	&:hover
+		transform: scale(1.05)
+	&__linkedIn
+		background: linear-gradient(94.8deg, #3394FF 0.79%, #0177FB 99.48%)
+	&__linkedIn:hover
+		background: linear-gradient(94.8deg, #0177FB 99.48%,#3394FF 0.79%)
+	&__nft
+		background: linear-gradient(94.8deg, #EF78B1 0.79%, #3500A7 99.48%)
+	&__pdf
+		background: linear-gradient(94.8deg, #EF7879 0.79%, #ED2224 99.48%)
+	&__pdf:hover
+		background: linear-gradient(94.8deg, #ED2224 99.48%,#EF7879 0.79%)
+	&__text
+		font-weight: 700
+		font-size: 12px
+		line-height: 20px
+		display: inline-block
+
+	&__leading
+		display: inline
+
+.roundedBorder
+	display: flex
+	border-radius: 6px
+	align-items: center
+	padding: 0 8px
+	justify-content: center
+	margin-top: 6px
+	margin-right: 6px
+	font-size: 14px
+	+m
+		margin-bottom: 6px
+
+.mobileCenter
+	+t
+		text-align: center
+		margin-top: 20px
+
+.startupLogo
+	width: 220px
+	margin: 12px 0
+	+t
+		margin: 12px auto
+
+.linkedInBtn
+	background: linear-gradient(115.39deg, #3393FF 6.94%, #0177FB 88.65%)
+.facebookBtn
+	background: linear-gradient(296.57deg, #4267B2 7.78%, #AAC5FD 91.11%)
+.whatsappBtn
+	background: linear-gradient(115.39deg, #85F091 6.94%, #4FCE5D 88.65%)
+.twitterBtn
+	background: linear-gradient(115.39deg, #121212 6.94%, #141414 88.65%)
+.mailBtn
+	background: linear-gradient(134.49deg, #F2AD93 2.5%, #FFD0BF 2.51%, #FF581C 96.67%)
+
+.imagegall
+	margin-right: 1rem
+
+.link
+	color: #0177FB
+	transition: 0.2s
+	text-decoration: underline
+	&:hover
+		color: #3394FF
+	+m
+		font-size: 12px
+
+.rightCards
+	display: flex
+	flex-direction: column
+	flex: 3
+
+.stickySocial
+	+m
+		position: fixed
+		bottom: 20px
+		left: 20px
+		right: 20px
+		z-index: 1000
+		border: 0.67px solid rgba(30, 24, 54, 0.16)
+
+// .safari
+// 	@media not all and (min-resolution:.001dpcm)
+// 		@supports (-webkit-appearance:none) and (stroke-color:transparent)
+// 			transform: translate(0) !important
+// 	@media screen and (-webkit-min-device-pixel-ratio:0)
+// 		@supports (-webkit-appearance:none) and (stroke-color:transparent)
+// 			transform: translate(0) !important
+
+.hideM
+	+m
+		display: none !important
+
+.showM
+	display: none !important
+	+m
+		display: flex !important
+
+.hideT
+	+t
+		display: none !important
+
+.showT
+	display: none !important
+	+t
+		display: flex !important
+
+.copyDiv
+	+a
+		width: 80% !important
+
+.text2
+	+a
+		width: 80% !important
+
+.credentialURL
+	+a
+		font-size: 14px !important
+
+.copyIcon
+	+a
+		margin: 0 5% !important
+
+.copyWidth
+	+a
+		max-width: 40ch !important
+
+.codeCards
+	+a
+		justify-content: center !important
+
+.codeBadge
+	+a
+		margin-left: 0px !important
+
+.loader
+	--path: #2f354520
+	--dot: var(--color)
+	--duration: 3s
+	width: 44px
+	height: 44px
+	position: relative
+
+	&:before
+		content: ''
+		width: 6px
+		height: 6px
+		border-radius: 50%
+		position: absolute
+		display: block
+		background: var(--dot)
+		top: 37px
+		left: 19px
+		transform: translate(-18px, -18px)
+		animation: dotRect var(--duration) cubic-bezier(0.785, 0.135, 0.15, 0.86) infinite
+
+	svg
+		display: block
+		width: 100%
+		height: 100%
+
+		rect
+			fill: none
+			stroke: var(--path)
+			stroke-width: 6px
+			stroke-linejoin: round
+			stroke-linecap: round
+			stroke-dasharray: 192 64 192 64
+			stroke-dashoffset: 0
+			animation: pathRect 3s cubic-bezier(0.785, 0.135, 0.15, 0.86) infinite
+
+	&.triangle
+		width: 48px
+		&:before
+			left: 21px
+			transform: translate(-10px, -18px)
+			animation: dotTriangle var(--duration) cubic-bezier(0.785, 0.135, 0.15, 0.86) infinite
+
+			display: inline-block
+			margin: 0 16px
+
+@keyframes pathRect
+	25%
+		stroke-dashoffset: 64
+	50%
+		stroke-dashoffset: 128
+	75%
+		stroke-dashoffset: 192
+	100%
+		stroke-dashoffset: 256
+
+@keyframes dotRect
+	25%
+		transform: translate(0, 0)
+	50%
+		transform: translate(18px, -18px)
+	75%
+		transform: translate(0, -36px)
+	100%
+		transform: translate(-18px, -18px)
+
+.description
+	background-color: #F8FAFB
+	padding: 32px
+	display: flex
+	flex-direction: row
+	+m
+		background-color: #fff
+		padding: 8px 16px
+		flex-direction: column
+	&__card
+		display: flex
+		flex-direction: column
+		flex: 2
+		margin: 0 auto
+		padding: 20px
+		max-width: 900px
+		// background-color: white
+		border-radius: 12px
+		// box-shadow: 0px 4px 24px 2px rgba(0, 0, 0, 0.12)
+		+m 
+			padding: 0 8px
+			max-width: 100%
+	&__title
+		color: #2C353D
+		margin-bottom: 5px
+		font-weight: 600
+		font-size: 22px
+		+m 
+			color: #80868B
+			font-size: 16px
+			font-weight: 400

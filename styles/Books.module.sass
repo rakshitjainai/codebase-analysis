@@ -1,0 +1,53 @@
+=w
+	@media only screen and (max-width: "1419px")
+		@content
+=x
+	@media only screen and (max-width: "1339px")
+		@content
+=d
+	@media only screen and (max-width: "1179px")
+		@content
+=t
+	@media only screen and (max-width: "1023px")
+		@content
+=v
+	@media only screen and (max-width: "870px")
+		@content
+		@content
+=m
+	@media only screen and (max-width: "767px")
+		@content
+=a
+	@media only screen and (max-width: "639px")
+		@content
+=mina
+	@media only screen and (min-width: "639px")
+		@content
+=s
+	@media only screen and (max-width: "474px")
+		@content
+=nl
+	&:not(:last-child)
+		@content
+=nf
+	&:not(:first-child)
+		@content
+
+.bg
+	position: fixed
+	bottom: 0
+	z-index: 100001
+	padding: 20px
+	height: 330px
+	background: #fff
+	border-radius: 20px
+	border: 3px solid #FFAF46
+	background-size: cover
+	margin: 2vw
+	+mina
+		background-image: url('https://ik.imagekit.io/yfetaruyc/book_gdobJ3UMMT.png')
+		width: 600px
+
+.hide
+	+a
+		display: none

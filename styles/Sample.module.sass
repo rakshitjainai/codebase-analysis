@@ -1,0 +1,66 @@
+=m
+	@media only screen and (max-width: "767px")
+		@content
+
+.sampleHero
+	+m
+		flex-direction: column
+		align-items: center
+		text-align: center
+
+.preview
+	transition: .5s ease
+	opacity: 0
+	position: absolute
+	top: 50%
+	left: 50%
+	transform: translate(-50%, -50%)
+	-ms-transform: translate(-50%, -50%)
+	text-align: center
+	background: rgba(255, 255, 255, 0.2)
+	// backdrop-filter: blur(7px)
+
+.image 
+	opacity: 1
+	display: block
+	width: 100%
+	height: auto
+	transition: .5s ease
+	backface-visibility: hidden
+
+.text 
+	// background-color: rgba(0,0,0,0.8)
+	// color: white
+	font-size: 14px
+	padding: 8px 16px
+	// border-radius: 12px
+
+.container:hover .image 
+	opacity: 0.3
+
+.container:hover .middle 
+	opacity: 0.9
+
+.middle
+	transition: .5s ease
+	opacity: 0
+	position: absolute
+	top: 50%
+	left: 50%
+	transform: translate(-50%, -50%)
+	-ms-transform: translate(-50%, -50%)
+	text-align: center
+
+.container 
+	position: relative
+	+m
+		margin-top: 10px !important
+		border: 5px solid #FBFBFB !important
+
+.mainContainer
+	+m
+		margin-right: 10px !important
+
+.mainContainer2
+	+m
+		margin-left: 10px !important

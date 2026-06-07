@@ -1,0 +1,143 @@
+=w
+    @media only screen and (max-width: "1419px")
+        @content
+=x
+    @media only screen and (max-width: "1339px")
+        @content
+=d
+    @media only screen and (max-width: "1179px")
+        @content
+=t
+    @media only screen and (max-width: "1023px")
+        @content
+=v
+    @media only screen and (max-width: "870px")
+        @content
+=m
+    @media only screen and (max-width: "767px")
+        @content
+=a
+    @media only screen and (max-width: "639px")
+        @content
+=s
+    @media only screen and (max-width: "474px")
+        @content
+=nl
+    &:not(:last-child)
+        @content
+=nf
+    &:not(:first-child)
+        @content
+
+$grey: #F8FAFB
+
+.body
+    background: $grey
+    position: relative
+
+.scrollRow::-webkit-scrollbar
+    height: 4px
+
+.scrollRow::-webkit-scrollbar-track
+    box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3)
+
+.scrollRow::-webkit-scrollbar-thumb
+    background-color: darkgrey
+
+.stageCard
+    width: 400px
+
+.stageheader
+    width: 400px
+    height: 100px
+    background: #FFF
+    border-radius: 24px
+    padding: 16px 24px
+    display: flex
+    flex-direction: column
+
+.subStageCard
+    width: 100%
+    margin: 16px 0
+    padding: 8px
+    border-radius: 24px
+    background: #FFF
+    transition: all .2s ease-in-out
+
+.subStageCard:hover
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1)
+    cursor: pointer
+
+.subStageLeading
+    width: 120px
+    height: 120px
+    min-width: 120px
+    border-radius: 16px
+    display: flex
+    justify-content: center
+    align-items: center
+
+.stageTitle
+    font-size: 18px
+    font-weight: 600
+    color: #2C353D
+    line-height: 20px
+
+.stageSubTitle
+    font-size: 14px
+    font-weight: 400
+    color: #2C353D
+    line-height: 16px
+    height: 100%
+    text-overflow: ellipsis
+
+.badgePill
+    border-radius: 100px
+    display: flex
+    flex-direction: row
+    font-size: 10px
+    font-weight: 400
+    line-height: 14px
+    padding: 3px 6px
+    width: fit-content
+    margin-right: 8px
+
+.scrollRow
+    width: fit-content
+    flex-wrap: nowrap
+    padding: 30px
+    overflow-x: scroll
+    display: flex
+    flex-direction: row
+
+.finalStage
+    display: flex
+    flex-direction: column
+    background-color: #fff
+    width: 400px
+    min-width: 400px
+    flex-grow: 1
+    padding: 8px
+    transition: all .2s ease-in-out
+    z-index: 100
+    +m
+        position: absolute
+        margin: 60px 20px
+        width: calc(100% - 40px)
+        border-radius: 30px
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1)
+        left: 0%
+        min-width: 100px
+
+.stageFinalGreyBox
+    width: 100%
+    background: $grey
+    border-radius: 24px
+    padding: 16px 24px
+    display: flex
+    flex-direction: column
+
+.showInMobile
+    display: none !important
+    +m
+        display: flex !important

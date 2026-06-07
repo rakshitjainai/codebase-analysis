@@ -1,0 +1,30 @@
+{
+  "title": "Cổng thông tin xác minh",
+  "fileVerification": "Xác minh dựa trên tệp",
+  "idVerification": "Sử dụng ID thông tin xác thực hoặc địa chỉ email",
+  "recommended": "(Khuyến nghị🔒)",
+  "uploadPdf": "Tải lên tệp PDF của Giấy chứng nhận",
+  "enterId": "Nhập ID thông tin xác thực hoặc địa chỉ email",
+  "idHelp1": "Tìm ID thông tin xác thực ở đâu? ↗",
+  "idHelp2": "Cách xác minh dựa trên tệp an toàn hơn? ↗",
+  "tampered": {
+    "title": "Chứng chỉ đã tải lên dường như bị giả mạo! ⚠️",
+    "filestatus": "Thận trọng! Không phải là một tập tin gốc",
+    "filemessage": "Nó có thể được giả mạo hoặc thậm chí đã trải qua một số thao tác tệp như nén, điều này cho thấy tệp đó không phải là tệp gốc. Thông thường, tệp được chia sẻ trên phương tiện truyền thông xã hội được nén tự động, vì vậy đừng hoảng sợ, hãy kiểm tra xem nội dung có xác thực không",
+    "contentstatus": "Nội dung bị thay đổi",
+    "contentmessage": "Các chi tiết văn bản trên thông tin xác thực đã được sửa đổi, điều này có nghĩa là thông tin xác thực đã tải lên là giả mạo.",
+    "contenttruestatus": "Nội dung chân thực ✅",
+    "contenttruemessage": "Các chi tiết văn bản trên thông tin xác thực là xác thực. Nội dung trong tệp là xác thực nhưng tệp có thể đã bị thay đổi, vui lòng kiểm tra các chi tiết thông tin xác thực được cung cấp bên dưới"
+  },
+  "authentic": {
+    "title": "Giấy chứng nhận đã tải lên là xác thực ✅",
+    "nftclaim": "không có người nhận",
+    "credentialid": "ID chứng chỉ:",
+    "credentialurl": "URL chứng chỉ:",
+    "credentialholder": "Chủ sở hữu chứng chỉ:",
+    "credentialissuer": "Tổ chức cấp chứng chỉ:",
+    "issuedate": "Ngày phát hành:",
+    "expireson": "Hết hạn vào:",
+    "expired": "Chứng chỉ đã tải lên đã hết hạn⌛"
+  }
+}

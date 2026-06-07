@@ -1,0 +1,123 @@
+=a
+	@media only screen and (max-width: "639px")
+		@content
+
+.Certificate
+	padding: 10px
+	transition: opacity 0.3s ease-in-out
+	opacity: 0
+
+.Certificate:hover
+	background-image: linear-gradient(to top, #00000070, transparent)
+	opacity: 1
+
+.MainShare
+	+a
+		margin-top: 120px !important
+		margin-right: -80% !important
+		position: absolute !important
+		z-index: 99 !important
+
+.MainShare:hover
+	background: rgba(158, 158, 158, 0.7) !important
+
+.Share:hover
+	background: #C8DBFD !important
+
+.Send:hover
+	background: #dee9fc
+
+.Certis
+	+a
+		flex-direction: column
+		align-items: center
+
+.Name
+	+a
+		text-align: center
+		margin-left: 0px !important
+
+.Signup
+	+a
+		display: flex
+		margin: 0 !important
+		justify-content: center
+
+.Credentials
+	+a
+		text-align: center
+		margin-left: 0px !important
+
+.About
+	+a
+		text-align: center
+		margin-left: 0px !important
+		margin-top: 12px !important
+
+.AboutText
+	+a
+		text-align: center
+		margin-left: 0px !important
+
+.Bio
+	+a
+		text-align: center
+		margin-left: 0px !important
+
+.Back
+	+a
+		display: flex
+		justify-content: center
+
+.Profile
+	+a
+		margin-top: 77px !important
+		margin-left: 0px !important
+
+.CertifiedBy
+	+a
+		margin-top: 115px !important
+		justify-content: center
+
+.C
+	+a
+		margin-right: 0px !important
+
+.Logo
+	+a
+		margin-top: -35px !important
+
+.IndiCertified
+	+a
+		margin-right: 0px !important
+		padding-right: 10px !important
+
+.Line
+	+a
+		position: absolute !important
+		margin-top: 122px !important
+
+.verified
+	-ms-overflow-style: none !important
+	scrollbar-width: none !important
+	overflow-x: scroll !important
+	white-space: nowrap !important
+	-webkit-overflow-scrolling: touch !important
+	&::-webkit-scrollbar
+		width: 0 !important
+		display: none
+
+.certificateCardTitle
+	font-size: 14px
+	font-weight: 600
+	font-family: "source sans pro"
+	line-height: 16px
+	overflow-x: scroll
+	-ms-overflow-style: none
+	scrollbar-width: none
+	white-space: nowrap
+	// text-overflow: ellipsis
+	-webkit-overflow-scrolling: touch
+	&::-webkit-scrollbar
+		width: 0
+		display: none

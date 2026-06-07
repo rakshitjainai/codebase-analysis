@@ -1,0 +1,30 @@
+{
+  "title": "Verification Portal",
+  "fileVerification": "File Based Verification",
+  "idVerification": "Using Credential ID or email address",
+  "recommended": "(Recommended🔒)",
+  "uploadPdf": "Upload credential PDF file",
+  "enterId": "Enter credential ID or email address",
+  "idHelp1": "Where to find credential ID? ↗",
+  "idHelp2": "How File based verification is more secure? ↗",
+  "tampered": {
+    "title": "Uploaded Certificate seems to be tampered! ⚠️",
+    "filestatus": "Caution! Not an original file",
+    "filemessage": "It may be forged or even went through some file operation like compression which signifies that file is not original one. Usually file shared on social media gets compressed automatically so don't panic, check if the content is authentic",
+    "contentstatus": "Content is altered",
+    "contentmessage": "The text details on the credential has been modified which signifies that the uploaded credential is forged.",
+    "contenttruestatus": "Content is authentic ✅",
+    "contenttruemessage": "The text details on the credential is authentic. Content in the file is authentic but file may have altered, please tally the credential details given below"
+  },
+  "authentic": {
+    "title": "Uploaded Certificate is authentic ✅",
+    "nftclaim": "Not Claimed",
+    "credentialid": "Credential ID:",
+    "credentialurl": "Credential URL:",
+    "credentialholder": "Credential Holder:",
+    "credentialissuer": "Credential Issuer:",
+    "issuedate": "Issue Date:",
+    "expireson": "Expires On:",
+    "expired": "Uploaded credential has been expired⌛"
+  }
+}

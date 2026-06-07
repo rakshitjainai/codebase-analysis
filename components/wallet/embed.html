@@ -1,0 +1,77 @@
+<div id="certificates" style="display: flex; flex-wrap: wrap"></div>
+<script src="
+https://cdn.jsdelivr.net/npm/js-md5@0.8.3/src/md5.min.js
+"></script>
+<script>
+  const email = "raj@certopus.com";
+  const noCertificateText = "No certificates found";
+
+  fetch("https://api.certopus.com/v1/wallet/" + md5(email))
+    .then((res) => res.json())
+    .then((res) => {
+      const container = document.getElementById("certificates");
+      const certificates = res.certificates;
+      if (!certificates || certificates.length === 0) {
+        const element = document.createElement("div");
+        const title = document.createElement("h2");
+        title.textContent = noCertificateText;
+        element.appendChild(title);
+        container.appendChild(element);
+        return;
+      }
+
+      const cbu = "https://d1zpw5mq5bnzyn.cloudfront.net/";
+
+      certificates.forEach((item) => {
+        var timestamp = new Date(item.on).toDateString();
+        var date = JSON.stringify(timestamp).slice(4, 16);
+        const element = document.createElement("a");
+        element.href = "https://certopus.com/c/" + item.id;
+        const certImage =
+          item.type === "badge"
+            ? cbu + "badges/" + item.id + ".png"
+            : cbu + "images/" + item.id + ".jpeg";
+        let secondaryImage = "";
+        if (item.type === "both") {
+          secondaryImage = cbu + "badges/" + item.id + ".png";
+        }
+        element.style =
+          "margin-top: 30px; margin-left: 15px; margin-right: 15px; display: flex; text-decoration: none;";
+        element.innerHTML = `
+          <div style="flex-direction: column;padding: 20px;height: 220px;width: 230px;border-radius: 7px;box-shadow: 0px 4px 12px rgba(44, 53, 61, 0.15);">
+              <div style="padding: 15px;width: 230px;height: 160px;margin-left: -20px;margin-top: -20px;border-radius: 12px;display: flex;justify-content: center;align-items: center;position: relative;">
+                  <img
+                  src="${certImage}"
+                  alt="Open Link to Load"
+                  style="object-fit: contain;width: 230px;height: 120px;border-radius: 6px;"
+                  />
+                  ${
+                    secondaryImage &&
+                    `<img
+                    src="${secondaryImage}"
+                    alt="Open Link to Load"
+                    style="object-fit: contain;width: 80px;height: 80px;border-radius: 6px;position: absolute;right: 0;bottom: 0;"
+                    />`
+                  }
+              </div>
+              <div>
+                  <div class="date" style="margin-top: 5px; color: black">
+                  <div style="overflow: hidden;white-space: nowrap;">${
+                    item.title
+                  }</div>
+                  <div style="display: flex; align-items: center;margin-top: 6px;">
+                      <img
+                      src="https://img.icons8.com/material-outlined/24/null/calendar--v1.png"
+                      alt="calendarIcon"
+                      style="height: 20px; width: 20px"
+                      />
+                      <span style="font-size: 12px; margin-left: 5px">${date}</span>
+                  </div>
+                  </div>
+              </div>
+          </div>
+  `;
+        container.appendChild(element);
+      });
+    });
+</script>

@@ -1,0 +1,30 @@
+{
+  "title": "Portail de vérification",
+  "fileVerification": "Vérification basée sur les fichiers",
+  "idVerification": "Utilisation de l'identifiant d'identification ou de l'adresse e-mail",
+  "recommended": "(Recommandé🔒)",
+  "uploadPdf": "Télécharger le fichier PDF des identifiants",
+  "enterId": "Entrez l'identifiant d'identification ou l'adresse e-mail",
+  "idHelp1": "Où trouver l'identifiant d'identification? ↗",
+  "idHelp2": "Comment la vérification basée sur les fichiers est-elle plus sécurisée ? ↗",
+  "tampered": {
+    "title": "Le certificat téléchargé semble avoir été falsifié ! ⚠️",
+    "filestatus": "Mise en garde! Pas un fichier original",
+    "filemessage": "Il peut être falsifié ou même avoir subi une opération de fichier telle que la compression, ce qui signifie que le fichier n'est pas celui d'origine. Habituellement, les fichiers partagés sur les réseaux sociaux sont compressés automatiquement, alors ne paniquez pas, vérifiez si le contenu est authentique",
+    "contentstatus": "Le contenu est modifié",
+    "contentmessage": "Les détails du texte sur l'identifiant ont été modifiés, ce qui signifie que l'identifiant téléchargé est falsifié.",
+    "contenttruestatus": "Le contenu est authentique ✅",
+    "contenttruemessage": "Les détails du texte sur les informations d'identification sont authentiques. Le contenu du fichier est authentique, mais le fichier peut avoir été modifié, veuillez tenir compte des informations d'identification fournies ci-dessous"
+  },
+  "authentic": {
+    "title": "Le certificat téléchargé est authentique ✅",
+    "nftclaim": "Non revendiqué",
+    "credentialid": "ID de certificat :",
+    "credentialurl": "URL du certificat :",
+    "credentialholder": "Titulaire du certificat :",
+    "credentialissuer": "Émetteur du certificat :",
+    "issuedate": "Date d'émission:",
+    "expireson": "Expire le:",
+    "expired": "Ce certificat a expiré⌛"
+  }
+}

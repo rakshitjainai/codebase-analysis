@@ -1,0 +1,30 @@
+{
+  "title": "Portal de Verificação",
+  "fileVerification": "Verificação baseada em arquivo",
+  "idVerification": "Usando ID de credencial ou endereço de e-mail",
+  "recommended": "(Recomendado🔒)",
+  "uploadPdf": "Carregar arquivo PDF de credencial",
+  "enterId": "Insira o ID da credencial ou endereço de e-maill",
+  "idHelp1": "Onde encontrar o ID da credencial? ↗",
+  "idHelp2": "Como a verificação baseada em arquivo é mais segura? ↗",
+  "tampered": {
+    "title": "O certificado carregado parece estar adulterado! ⚠️",
+    "filestatus": "Cuidado! Não é um arquivo original",
+    "filemessage": "Pode ser forjado ou mesmo passar por alguma operação de arquivo como compressão, o que significa que o arquivo não é original. Normalmente o ficheiro partilhado em redes sociais é comprimido automaticamente, por isso não entre em pânico, verifique se o conteúdo é autêntico.",
+    "contentstatus": "O conteúdo é alterado",
+    "contentmessage": "Os detalhes do texto na credencial foram modificados, o que significa que a credencial carregada é forjada.",
+    "contenttruestatus": "Content is authentic ✅",
+    "contenttruemessage": "Os detalhes do texto na credencial são autênticos. O conteúdo do arquivo é autêntico, mas o arquivo pode ter sido alterado, conte os detalhes da credencial fornecidos abaixo"
+  },
+  "authentic": {
+    "title": "O certificado carregado é autêntico ✅",
+    "nftclaim": "Não reivindicado",
+    "credentialid": "ID da credencial:",
+    "credentialurl": "URL da credencial:",
+    "credentialholder": "Titular da credencial:",
+    "credentialissuer": "Emissor de credenciais:",
+    "issuedate": "Data de Emissão:",
+    "expireson": "Expira em:",
+    "expired": "A credencial carregada expirou⌛"
+  }
+}

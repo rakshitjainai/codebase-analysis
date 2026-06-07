@@ -1,0 +1,67 @@
+{
+  "title": "Diseñar y entregar certificados verificables | Certopus",
+  "description": "Certopus es la plataforma de credenciales digitales más confiable para diseñar, generar, almacenar y enviar certificados verificables e insignias digitales directamente desde la punta de sus dedos",
+  "keywords": "certopus, credenciales digitales, qué son las credenciales digitales, plataforma de credenciales, certificados digitales, credenciales digitales, software de administración de credenciales digitales, credenciales digitales, plataforma de credenciales digitales superior, plataforma de credenciales digitales, credenciales digitales verificables, credenciales de linkedin, certificados de linkedin, insignias de estudiantes, emitir credenciales digitales, alternativas certifier, alternativas accredible, alternativas credly, alternativas sertifier",
+  "bookDemo": "Reserve demostración",
+  "heroTitle": "Un potente y fiable Solución para",
+  "heroSub": "¿Quiere crear credenciales digitales, como certificados e insignias, que sean seguras, fáciles de acceder, mantener y compartir? Certopus es lo que necesitas.",
+  "orgUsers": "organizaciones lo han simplificado la emisión de su certificado con Certopus",
+  "contactUs": "Contáctenos",
+  "noCreditCard": "Sin tarjeta de crédito requerida",
+  "email": "Correo electrónico",
+  "claimFree": "Reclamar gratis",
+  "cards": {
+    "one": "Recompense los logros, fomente las habilidades y muestre habilidades con insignias digitales que cumplan con los Estándares Open Badge.",
+    "two": "Emite certificados digitales seguros y hermosos que no pueden ser alterados o falsificados con nuestra seguridad de nivel bancario.",
+    "three": "Mejora las habilidades de tus destinatarios con microcredenciales. Simplifica el proceso de emisión y gestión de tus credenciales."
+  },
+  "getStarted": {
+    "title": "Empezar con ",
+    "sub": "Aprenda a diseñar, generar en masa, automatizar la emisión de certificados e insignias y obtener información valiosa.",
+    "t1": "Crear una cuenta gratuita",
+    "s1": "Regístrese gratis para obtener acceso a Certopus, así como 50 créditos de certificado gratuitos para probar los servicios.",
+    "t2": "Diseña tus Credenciales",
+    "s2": "Diseñe credenciales utilizando nuestro motor de plantillas, que incluye una rica biblioteca de certificados o insignias diseñados profesionalmente.",
+    "t3": "Emitir credenciales",
+    "s3": "¡Puedes generar PDF de alta calidad de forma masiva y entregar los certificados personalizados a los destinatarios con unos pocos clics!",
+    "t4": "Obtener información",
+    "s4": "¡Obtenga información sobre el rendimiento de su campaña y planifique en consecuencia para obtener la mejor respuesta de la audiencia!"
+  },
+  "proofOne": "Organizaciones de renombre confían en Certopus para sus credenciales digitales",
+  "proofTwo": "Países donde se emiten, acceden, verifican y comparten las credenciales de Certopus",
+  "feature": {
+    "live": "Véalo en vivo",
+    "t1": "Diseñador y plantillas fáciles de usar",
+    "s1": "Diseñe hermosos certificados e insignias dentro de Certopus con la ayuda de nuestra biblioteca de plantillas diseñadas profesionalmente, y también puede usar sus propios diseños.",
+    "t2": "Generación y automatización masiva",
+    "s2": "El tiempo es la moneda del siglo XXI; guárdelo con nuestra función de generación masiva y configúrelo completamente en piloto automático usando API y nuestras integraciones sin código con su LMS y herramientas de uso diario.",
+    "t3": "Experiencia de marca con marca blanca",
+    "s3": "¿Quiere mejorar la reputación de su marca y atraer a más estudiantes? Muestre sus credenciales en su propio sitio web con su propia marca. Genere confianza y reconocimiento entre sus estudiantes con nuestro módulo de etiquetado blanco.",
+    "t4": "Información rica en datos",
+    "s4": "Descubra el poder de sus credenciales digitales con el panel de análisis de Certopus. Con Certopus, puede monitorear el alcance y el impacto de sus certificados e insignias en varias plataformas. También puede medir el retorno de la inversión de sus programas de acreditación y optimizar su marketing. estrategias y mejorar la reputación de su marca"
+  },
+  "social": {
+    "sub": "Compartiendo socialmente",
+    "title": "Crecer con la red",
+    "description": "Cuando sus alumnos muestran las credenciales digitales que usted emite utilizando Certopus, se convierten en embajadores de su marca. Crea un efecto de red viral cuando muestran sus logros, lo que le ayuda a llegar a más clientes potenciales. Este es un imán de clientes potenciales que aumenta las conversiones en un 50%. No te pierdas esta oportunidad."
+  },
+  "polygon": {
+    "title": "Emisión de credenciales Web3 simplificada",
+    "sub": "Certopus ha colaborado con Polygon ID para ayudarle a cumplir con los últimos estándares de la industria:"
+  },
+  "getStartedBtn": "Empezar",
+  "integrations": {
+    "t1": "API REST y webhooks",
+    "s1": "Automatice todo el proceso de emisión y gestión de credenciales con API y webhooks.",
+    "t2": "Plataformas LMS líderes",
+    "s2": "Emitir certificados e insignias tan pronto como los alumnos completen un curso a su propio ritmo.",
+    "t3": "Hojas de cálculo",
+    "s3": "Emite cómodamente certificados e insignias en masa cargando datos en formato de hoja de cálculo.",
+    "t4": "Formularios",
+    "s4": "Emite certificados e insignias tan pronto como recibas una entrada en el formulario.",
+    "t5": "Plataformas de seminarios web",
+    "s5": "Emitir certificados e insignias automáticamente a los asistentes a seminarios web o reuniones.",
+    "t6": "Plataformas de integración",
+    "s6": "Integre Certopus con miles de aplicaciones de terceros utilizando plataformas de integración"
+  }
+}
